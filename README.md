@@ -90,11 +90,6 @@ An event discovery and ticketing website.
 -   [Source code on
     GitHub](https://github.com/rajni030190-Dev/eventpass-namibia)
 
-> Note: The EventPass repository and its Git history should undergo a
-> complete security review for backups, database exports, configuration
-> files, and exposed credentials before the repository is promoted or
-> pinned publicly.
-
 ## Professional Experience
 
 ### Software Developer --- CS Software Solutions
